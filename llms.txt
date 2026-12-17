@@ -1,0 +1,36 @@
+# Towfik Ahmed Razin
+
+> Personal portfolio of Towfik Ahmed Razin — Innovation Engineer at Softrly, web developer, and science enthusiast based in Napoli, Italy.
+
+- Website: https://towfikahmed0.github.io/
+- Location: Napoli, Italy
+- Work: Innovation Engineer at [Softrly](https://softrly.com/) (2026–Present)
+- Work Email: towfikahmed@softrly.com
+- Personal Email: towfikahmedrazin@gmail.com
+- X (Twitter): https://x.com/iamtowfikahmed
+- GitHub: https://github.com/towfikahmed0
+- Facebook: https://facebook.com/towfikahmed07
+- Instagram: https://www.instagram.com/towfikahmed07/
+
+## Work
+
+- **Innovation Engineer** — [Softrly](https://softrly.com/) (2026–Present)
+  - Contact: towfikahmed@softrly.com
+
+## Education
+
+- **Higher Secondary Certificate (HSC)** — BAF Shaheen College, Dhaka (2025–2026)
+- **Secondary School Certificate (SSC)** — United Islamia Government High School, Madaripur (2018–2024)
+
+## Projects
+
+- [My Lib](https://mylib.softrly.com/) ([GitHub](https://github.com/towfikahmed0/mylib)): Personal library manager and Progressive Web App (PWA) featuring Google Gemini AI book insights, QR/ISBN scanning, and real-time Firebase synchronization.
+- [Snaprly](https://snaprly.softrly.com/): Free, privacy-first browser document scanner and PDF maker with auto-crop, enhancement, redaction, and instant export—no account, watermark, or server uploads.
+- [Schoolrly](https://schoolrly.com/) (Contributed): Modern school management platform by Softrly for schools and colleges, streamlining attendance tracking, fee collection, exam results, and administrative workflows.
+- [Bornopath](https://bornopath.kinsta.page/) ([GitHub](https://github.com/towfikahmed0/Bornopath)): Free, open-source English vocabulary learning platform with interactive exercises, word details, and daily learning features.
+- [WordVo](https://wordvo.kinsta.page/) ([GitHub](https://github.com/towfikahmed0/wordvo)): Interactive static web application for testing and improving English vocabulary.
+- [E2B Web Dictionary](https://e2bdictionary.kinsta.page/) ([GitHub](https://github.com/towfikahmed0/e2b_dictionary)): Python-generated English-to-Bangla dictionary providing meanings, synonyms, and Bengali translations.
+
+## Writings
+
+- [ঘুমের পেছনের বিজ্ঞান - ট্যকিয়ন (Science Behind Sleep)](https://www.tachyonts.com/2025/08/02/science-behind-sleep/): Bengali science article on the biology and necessity of sleep, published on Tachyonts (August 2, 2025).
